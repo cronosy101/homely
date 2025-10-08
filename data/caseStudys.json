@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Project Miraj",
+    "tekst": "A smart automation solution that integrates lighting, security, and energy management into a single system.",
+    "image": "/case-studys/case-study-001.jpg"
+  },
+  {
+    "title": "Project One",
+    "tekst": "An innovative home management system that combines comfort and energy efficiency for a modern household.",
+    "image": "/case-studys/case-study-002.jpg"
+  },
+  {
+    "title": "Project Suite",
+    "tekst": "An all-in-one smart home platform that seamlessly connects devices and systems for optimal control.",
+    "image": "/case-studys/case-study-003.jpg"
+  }
+]

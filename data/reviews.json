@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Great service and fast delivery!",
+    "name": "Sophie Johnson",
+    "rating": 5
+  },
+  {
+    "text": "Product was good, exactly what I needed.",
+    "name": "Mark Davis",
+    "rating": 4
+  },
+  {
+    "text": "Fantastic quality and friendly staff!",
+    "name": "Jeremy Baker",
+    "rating": 5
+  },
+  {
+    "text": "The product met my expectations, very satisfied.",
+    "name": "Emma Peterson",
+    "rating": 4
+  },
+  {
+    "text": "Very satisfied with the fast delivery and great service.",
+    "name": "Laura Dawson",
+    "rating": 5
+  },
+  {
+    "text": "Good value for money and quick response to questions.",
+    "name": "Tom Vernon",
+    "rating": 4
+  },
+  {
+    "text": "Product looks good and works as expected.",
+    "name": "Annette Grant",
+    "rating": 3
+  },
+  {
+    "text": "Smooth ordering and customer-friendly service!",
+    "name": "Ryan Meyer",
+    "rating": 5
+  }
+]

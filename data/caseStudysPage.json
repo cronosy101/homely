@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Smart Home Renovation",
+    "description": "A complete smart home transformation integrating lighting, climate control, and security automation for a modern villa.",
+    "date": "2025-05-12",
+    "image": "/caseStudiesPage/casestudie-001.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Office Automation Upgrade",
+    "description": "We upgraded a 4-floor office with energy-efficient lighting and automated blinds using motion sensors and AI control.",
+    "date": "2025-03-28",
+    "image": "/caseStudiesPage/casestudie-002.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Luxury Apartment Setup",
+    "description": "Installed a voice-controlled environment system in a high-end apartment, connecting devices through a unified app experience.",
+    "date": "2024-11-15",
+    "image": "/caseStudiesPage/casestudie-003.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Smart Retail Experience",
+    "description": "Automated lighting and display systems for a flagship store to enhance customer engagement and reduce energy costs.",
+    "date": "2024-08-05",
+    "image": "/caseStudiesPage/casestudie-004.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Eco-Friendly Hotel Automation",
+    "description": "Developed an eco-smart system for a boutique hotel, controlling temperature, lighting, and guest comfort through occupancy sensors.",
+    "date": "2024-06-22",
+    "image": "/caseStudiesPage/casestudie-005.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Smart Campus Project",
+    "description": "Implemented a connected ecosystem across multiple university buildings — including access control, climate regulation, and security monitoring.",
+    "date": "2024-03-10",
+    "image": "/caseStudiesPage/casestudie-006.jpg"
+  }
+]

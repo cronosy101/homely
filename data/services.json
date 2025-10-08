@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Control Lighting",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "Lightbulb"
+  },
+  {
+    "title": "Smart Security",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "ShieldCheck"
+  },
+  {
+    "title": "Adjust Climate",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "Thermometer"
+  },
+  {
+    "title": "CCTV Surveillance",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "Cctv"
+  },
+  {
+    "title": "Fast Network",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "Wifi"
+  },
+  {
+    "title": "Real Time Notification",
+    "text": "Nemo enim ipsam voluptatem voluptears aspernatur aut odit fugit, consequuntur magni dolores.",
+    "icon": "BellRing"
+  }
+]
