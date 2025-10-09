@@ -6,11 +6,8 @@ import CaseStudys from '@/components/CaseStudys';
 
 function page() {
   return (
-    <div className="relative">
-      {/* Navbar */}
-
+    <div>
       <Header />
-
       <MainServices />
       <HowItWorks />
       <CaseStudys />

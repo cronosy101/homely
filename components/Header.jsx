@@ -15,7 +15,6 @@ function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Configuratie voor alle pagina's
   const headerConfig = {
     '/services': {
       image: '/header-image-003.jpg',
@@ -44,11 +43,10 @@ function Header() {
     },
   };
 
-  // Kies configuratie op basis van pathname
   const { image, h2, p } = headerConfig[pathname] || headerConfig.default;
 
   return (
-    <div className="relative h-[800px] w-full overflow-hidden">
+    <div className="relative w-full h-[500px] sm:h-[600px] md:h-[700px] lg:h-[800px] overflow-hidden">
       {/* Parallax image */}
       <div
         className="absolute inset-0 z-10"
@@ -61,14 +59,14 @@ function Header() {
       <div className="absolute inset-0 bg-black/50 z-20 pointer-events-none" />
 
       {/* Content gecentreerd */}
-      <div className="relative z-30 h-full flex flex-col items-center justify-center gap-15">
-        <h2 className="text-white text-6xl font-bold w-[800px] text-center opacity-0 [animation:fadeUp_1s_ease-out_forwards_0s]">
+      <div className="relative z-30 h-full flex flex-col items-center justify-center gap-6 sm:gap-10">
+        <h2 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-center max-w-full px-4 sm:px-6 md:px-10 opacity-0 [animation:fadeUp_1s_ease-out_forwards_0s]">
           {h2}
         </h2>
-        <p className="w-[600px] text-2xl text-white text-center opacity-0 [animation:fadeUp_1s_ease-out_forwards_0.5s]">
+        <p className="text-white text-lg sm:text-xl md:text-2xl text-center max-w-xl px-4 sm:px-6 md:px-0 opacity-0 [animation:fadeUp_1s_ease-out_forwards_0.5s]">
           {p}
         </p>
-        <div className="text-white flex gap-10 text-2xl opacity-0 [animation:fadeUp_1s_ease-out_forwards_1s]">
+        <div className="text-white flex flex-col sm:flex-row gap-4 sm:gap-10 text-2xl opacity-0 [animation:fadeUp_1s_ease-out_forwards_1s]">
           <button className="border rounded-2xl px-6 py-2 bg-emerald-300 hover:cursor-pointer hover:bg-emerald-300/50">
             get started
           </button>
